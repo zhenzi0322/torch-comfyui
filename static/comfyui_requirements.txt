@@ -54,5 +54,5 @@ watchdog
 qwen-vl-utils
 redis
 GitPython
-comfy-aimdo==0.6.0
+comfy-aimdo
 comfy-angle
